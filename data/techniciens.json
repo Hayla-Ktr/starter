@@ -1,0 +1,7 @@
+{
+  "techniciens": [
+    { "id": 1, "nom": "Dupont", "specialite": "hardware" },
+    { "id": 2, "nom": "Martin", "specialite": "reseau" },
+    { "id": 3, "nom": "Bernard", "specialite": "logiciel" }
+  ]
+}
